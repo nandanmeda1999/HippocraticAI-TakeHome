@@ -1,6 +1,6 @@
 # System Diagram
 
-This document describes the current prompt flow and component interactions in [`main.py`](/Users/nandan/hippocratic/AI%20Agent%20Deployment%20Engineer%20Takehome/main.py).
+This document describes the current prompt flow and component interactions.
 
 ```mermaid
 flowchart LR
